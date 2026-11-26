@@ -29,6 +29,7 @@ I enjoy exploring new technologies, solving technical challenges, and continuous
 
 ---
 
+
 ## 🛠️ Technical Skills
 
 **Programming Languages**
@@ -36,26 +37,34 @@ I enjoy exploring new technologies, solving technical challenges, and continuous
 - SQL
 - C#
 
-**AI & Machine Learning**
-- Machine Learning & Deep Learning
+**Artificial Intelligence & Machine Learning**
+- Machine Learning
+- Deep Learning
 - Computer Vision
 - Natural Language Processing (NLP)
-- OpenCV, TensorFlow, PyTorch
+- TensorFlow
+- PyTorch
+- OpenCV
 
-**Data & Backend Technologies**
-- LangChain
-- ChromaDB
-- FastAPI
-- Gradio
+**Data Engineering & Data Management**
+- SQL & Database Management
+- Data Processing
+- Data Modeling
 
 **Cloud & Infrastructure**
-- Linux Fundamentals
-- Networking Fundamentals
-- Cloud Architecture Fundamentals
+- Cloud Architecture
+- Linux
+- Computer Networking
 
-**Tools**
-- Git & GitHub
+**Backend & AI Development**
+- LangChain
+- FastAPI
+- ChromaDB
+- Gradio
 
+**Tools & Platforms**
+- Git
+- GitHub
 
 ---
 
@@ -72,7 +81,8 @@ An AI-powered academic management system designed to support university students
 
 **Technologies:** Python, LangChain, ChromaDB, Hugging Face, FastAPI, Gradio.
 
-**Achievement:** Awarded Excellent and recognized as Best Project Across Departments at the Faculty Annual Forum.
+**Achievement:** Received an Excellent grade and was recognized as the Best Project Across Departments at the Faculty Annual Forum.
+
 
 [View Repository](https://github.com/shahdmakkawy/rafiq-bot)
 
